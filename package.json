@@ -1,0 +1,29 @@
+{
+  "name": "one-station-music-suite",
+  "version": "0.1.0",
+  "description": "A comprehensive music management and streaming application for unified audio experience",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/",
+    "build": "echo 'Build script here'"
+  },
+  "keywords": [
+    "music",
+    "streaming",
+    "audio",
+    "player",
+    "suite"
+  ],
+  "author": "One Station Music Suite Team",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0",
+    "nodemon": "^3.0.0"
+  },
+  "dependencies": {}
+}
